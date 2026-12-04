@@ -1,0 +1,15 @@
+[Event "Starting Out: The c3 Sicilian / Squeezing the Sicilian"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Anti-Alapin-System"]
+[Black "O'Kelly-System"]
+[Result "*"]
+[Annotator "John Emms / Alexander Khalifman"]
+[ECO "B22"]
+[PlyCount "12"]
+[GameId "2359454918381681"]
+[SourceVersionDate "2021.09.13"]
+
+{[%evp 0,30,28,28,51,3,-3,-2,-6,-10,-3,19,-11,12,30,22,29,8,33,42,60,43,47,14,16,6,-2,5,0,-2,-10,0,13]} 1. e4 c5 2. c3 {[%csl Yd4][%cal Gd2d4] Das ist das Alapin-System gegen die Sizilianische Verteidigung. Mit diesem Zug bereitet Weiß ein starkes Bauernzentrum mit d2-d4 vor. Im Gegensatz zum Offenen Sizilianer gibt hier Weiß den Damenbauern nicht gegen den schwarzen Läuferbauern auf, sondern versucht ein eigenes Bauernzentrum der möglichen schwarzen Mehrheit entgegenzusetzen.} {Das O'Kelly-System startet mit} a6 3. Nf3 {Hier geht Weiß am besten in den Offenen Sizilianer über, um eine Art Angenommenes Damengambit zu vermeiden.} d5 4. exd5 Qxd5 5. d4 Bg4 {Weiß hat erfolgreich die Stellung in eine Art Aggressives Alapin-System transformiert. Normalerweise wäre der Zug a7-a6 auch nicht besonders sinnvoll, hier allerdings beschützt er das Feld b5.} 6. Be2 e6 *
+

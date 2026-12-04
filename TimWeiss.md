@@ -55,26 +55,29 @@
 ----------------------------------------------------------------------------------------------------------------------------------
 ## 02 Italienische Partie
 ----------------------------------------------------------------------------------------------------------------------------------
-### Sveshnikov-Angriff	
+### Giouco Piano  
 ----------------------------------------------------------------------------------------------------------------------------------
-01 Sveshnikov-Angriff - Forciertes System  
-02 Sveshnikov-Angriff - Anti-Sveshnikov-System
+01 Giouco Piano -  Modernes System  
+02 Giouco Piano -  Springerausfall  
+03 Giouco Piano -  Umgruppierung  
+04 Giouco Piano -  Klassisches System  
+05 Giouco Piano -  Italienische Alternativen  
+06 Giouco Piano -  Zentrumsgegenstoß  
 
 ----------------------------------------------------------------------------------------------------------------------------------
-### Schottisches Gambit  
+### Zweispringerspiel   
 ----------------------------------------------------------------------------------------------------------------------------------
-03 Schottisches Gambit - Modernes System  
-04 Schottisches Gambit - Klassisches System  
-05 Schottisches Gambit - Anti-Schottisches Gambit  
-06 Schottisches Gambit - Lokander-System  
-07 Schottisches Gambit - Zweispringerspiel  
+07 Zweispringerspiel  - Klassisches System  
+08 Zweispringerspiel  - Früher Zentrumsgegenstoß  
+09 Zweispringerspiel  - Königsfianchetto  
 
 ----------------------------------------------------------------------------------------------------------------------------------
-### Anti-Italienische Partie  
+### Anti-Italienisch
 ----------------------------------------------------------------------------------------------------------------------------------
-08 Anti-Italienische Partie - Ungarische Partie  
-09 Anti-Italienische Partie - Semi-Italienisch  
-10 Anti-Italienische Partie - Geschlossenes System  
+10 Anti-Italienisch - Ungarische Partie  
+11 Anti-Italienisch - Semi-Italienisch  
+12 Anti-Italienisch - Frühes Fianchetto  
+13 Anti-Italienisch - Geschlossenes System  
 
 ----------------------------------------------------------------------------------------------------------------------------------
 ## 03 Philidor-Verteidigung  
@@ -156,18 +159,17 @@
 ----------------------------------------------------------------------------------------------------------------------------------
 ## 07 Skandinavische Verteidigung  
 ----------------------------------------------------------------------------------------------------------------------------------
-### Aggressives System  
+### Klassisches System  
 ----------------------------------------------------------------------------------------------------------------------------------
-01 Aggressives System - Klassisches System  
-02 Aggressives System - Zentrumsspiel  
+01 Klassisches System - Shirov-Angriff  
+02 Klassisches System - Bronstein-System  
 
 ----------------------------------------------------------------------------------------------------------------------------------
 ### Positionelles System  
 ----------------------------------------------------------------------------------------------------------------------------------
 03 Positionelles System - Modernes System    
-04 Positionelles System - Alternatives System  
-05 Positionelles System - Königsfianchetto  
-06 Positionelles System - Portugiesisches Gambit  
+04 Positionelles System - Königsfianchetto  
+05 Positionelles System - Portugiesisches Gambit  
 
 ----------------------------------------------------------------------------------------------------------------------------------
 ## 08 Alekhine-Verteidigung  
@@ -215,20 +217,20 @@
 ----------------------------------------------------------------------------------------------------------------------------------
 ### Buch 1: Sizilianische Verteidigung  
 ----------------------------------------------------------------------------------------------------------------------------------
-01 Aggressives IDB-System   - Abtauschsystem, Zentrumgsgegenstoß, Benjamin-Gambit  
-02 Positionelles IDB-System - Klassisches Fianchetto, IDB-Systeme, Anti-Alapin-Gambit  
-03 Pavasovic-Gambit         - Angenommenes und Abgelehntes Gambit, Damenflügel-Fianchetto  
-04 Läufergambit             - Angenommenes und Abgelehntes Gambit, Modernes Fianchetto  
-05 Anti-Alapin-System       - Französisches System, Pirc-System, Geschlossenes System, Alternatives System  
+01 Aggressives IDB-System       - Abtauschsystem, Zentrumgsgegenstoß, Benjamin-Gambit  
+02 Positionelles IDB-System     - Klassisches Fianchetto, IDB-Systeme, Anti-Alapin-Gambit  
+03 Pavasovic-Gambit             - Angenommenes und Abgelehntes Gambit, Damenflügel-Fianchetto  
+04 Läufergambit                 - Angenommenes und Abgelehntes Gambit, Modernes Fianchetto  
+05 Anti-Alapin-System           - Französisches System, Pirc-System, Geschlossenes System, Alternatives System  
 
 ----------------------------------------------------------------------------------------------------------------------------------
 ### Buch 2: Offene Spiele  
 ----------------------------------------------------------------------------------------------------------------------------------
-01 Italienische Partie      - Sveshnikov-Angriff  
-02 Zweispringerspiel        - Schottisches Gambit  
-03 Anti-Italienisch         - Ungarische Partie, Semi-Italienisch, Frühes Fianchetto, Geschlossenes Italienisch  
-04 Philidor-Verteidigung    - Antoshin-Verteidigung, Larsen-Verteidigung, Hanham-Verteidigung, Moderne Verteidigung  
-05 Russische Verteidigung   - Steinitz-System, Elefanten-Gambit, Lettisches Gambit
+01 Italienische Partie          - Giouco Piano
+02 Zweispringerspiel            - Zweispringerspiel   
+03 Anti-Italienisch             - Ungarische Partie, Semi-Italienisch, Frühes Fianchetto, Geschlossenes Italienisch  
+04 Philidor-Verteidigung        - Antoshin-Verteidigung, Larsen-Verteidigung, Hanham-Verteidigung, Moderne Verteidigung  
+05 Russische Verteidigung       - Steinitz-System, Elefanten-Gambit, Lettisches Gambit
 
 ----------------------------------------------------------------------------------------------------------------------------------
 ### Buch 3: Halboffene Spiele
